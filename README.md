@@ -9,17 +9,6 @@
 <br>
 
 
-
-	
-<h1 align="left"><b>About me </b></h1>
-
-<br>
-
-- A passionate Self-taught Front-end developer
-- Systems Engineer student
-- Currently learning Web Development by Self
-- I’m currently open for an Internship or a new job opportunity
-
 <br><br>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
